@@ -1,0 +1,12 @@
+build/
+*.o
+*.obj
+*.exe
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pgm
+.DS_Store
+
+# Note: results/*.csv and results/*.png are intentionally NOT ignored -
+# committing benchmark results and plots is part of the deliverable.
